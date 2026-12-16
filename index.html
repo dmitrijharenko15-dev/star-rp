@@ -43,7 +43,6 @@
 </head>
 <body class="min-h-screen flex flex-col justify-between grid-bg selection:bg-white selection:text-black">
 
-  <!-- Шапка -->
   <header class="w-full border-b border-white/10 bg-dark-950/80 backdrop-blur-md sticky top-0 z-20">
     <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
       <a href="#" class="font-display font-black tracking-wider text-xl text-white uppercase">
@@ -57,65 +56,7 @@
     </div>
   </header>
 
-  <!-- Основний блок -->
   <main class="flex-1 flex items-center justify-center px-4 py-12">
     <div class="w-full max-w-2xl text-center space-y-7">
-
       <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-zinc-300 tracking-wide uppercase">
-        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-        <span id="clientMeta">MTA:SA RolePlay • v4.3 • 7.44 ГБ</span>
-      </div>
-
-      <h1 id="mainTitle" class="font-display font-black text-4xl sm:text-6xl tracking-tight text-white uppercase leading-tight">
-        STAR RP
-      </h1>
-
-      <!-- Кнопки дій -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
-        <a id="downloadBtn" href="https://fex.net/uk/s/lvlavvv" target="_blank" rel="noopener noreferrer"
-           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white text-black font-semibold text-base hover:bg-zinc-200 transition shadow-lg shadow-white/5">
-          <i class="fa-solid fa-download"></i>
-          <span>Завантажити клієнт</span>
-        </a>
-
-        <a id="discordBtn" href="https://discord.gg/bMaRPjCjE" target="_blank" rel="noopener noreferrer"
-           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-dark-800 hover:bg-dark-700 text-white font-semibold text-base border border-white/15 transition">
-          <i class="fa-brands fa-discord text-indigo-400 text-lg"></i>
-          <span>Приєднатися до Discord</span>
-        </a>
-      </div>
-
-      <p class="text-xs text-zinc-500 pt-1">
-        Пряме завантаження через FEX.NET • Без сторонньої реклами на сторінці
-      </p>
-    </div>
-  </main>
-
-  <!-- Підвал -->
-  <footer class="w-full border-t border-white/10 bg-dark-950/90 py-5 px-4">
-    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-400">
-      <div id="copyrightText">© STAR RP. Усі права захищено.</div>
-      <div id="authorSig" class="font-mono text-zinc-300">#By Leonid and Huiak</div>
-    </div>
-  </footer>
-
-  <script>
-    const CONFIG = {
-      title: "STAR RP",
-      meta: "MTA:SA RolePlay • v4.3 • 7.44 ГБ",
-      downloadUrl: "https://fex.net/uk/s/lvlavvv",
-      discordUrl: "https://discord.gg/bMaRPjCjE",
-      copyright: "© STAR RP. Усі права захищено.",
-      author: "#By Leonid and Huiak"
-    };
-
-    document.getElementById("mainTitle").textContent = CONFIG.title;
-    document.getElementById("clientMeta").textContent = CONFIG.meta;
-    document.getElementById("downloadBtn").href = CONFIG.downloadUrl;
-    document.getElementById("discordBtn").href = CONFIG.discordUrl;
-    document.getElementById("topDiscordBtn").href = CONFIG.discordUrl;
-    document.getElementById("copyrightText").textContent = CONFIG.copyright;
-    document.getElementById("authorSig").textContent = CONFIG.author;
-  </script>
-</body>
-</html>
+        <span class="w-2 h-2 rounded-full bg-emerald-400">
